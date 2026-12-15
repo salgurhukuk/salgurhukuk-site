@@ -106,12 +106,17 @@
             --pelin-gold: #c7a44a;
         }
 
+        html,
+        body {
+            overflow-x: clip;
+            max-width: 100%;
+        }
+
         body { 
             font-family: 'Montserrat', sans-serif; 
             background-color: #fff; 
             color: var(--navy); 
             line-height: 1.6;
-            overflow-x: hidden;
         }
 
         h1, h2, h3, h4 { font-family: 'Marcellus', serif; }
@@ -482,10 +487,19 @@
             padding: 45px 0;
             margin-top: 60px;
         }
+        .th-process-card,
+        .content-grid > div,
+        .header-container,
+        footer .container {
+            min-width: 0;
+            max-width: 100%;
+        }
+
         footer a {
             color: var(--pelin-gold);
             text-decoration: none;
-            margin: 0 8px;
+            display: inline-block;
+            margin: 2px 8px;
             transition: 0.2s;
         }
         footer a:hover { color: #fff; }
@@ -503,11 +517,12 @@
         }
 
         @media (max-width: 768px) {
+            .hizmet-link:hover { transform: none; }
             .header-container { justify-content: center; text-align: center; }
             .main-nav { justify-content: center; gap: 15px; }
             .profile-img-wrapper {
                 max-width: 320px;
-                box-shadow: 15px 15px 0 var(--navy);
+                box-shadow: 8px 8px 0 var(--navy);
                 margin-bottom: 30px;
             }
             .profile-section {
