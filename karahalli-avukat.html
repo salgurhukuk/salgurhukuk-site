@@ -17,24 +17,29 @@
     <meta property="og:url" content="https://salgurhukuk.com/karahalli-avukat.html">
     <meta property="og:image" content="https://salgurhukuk.com/images/avukat-esref-salgur2.webp">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://salgurhukuk.com/#website",
+      "url": "https://salgurhukuk.com/",
+      "name": "Salgür Hukuk & Danışmanlık",
+      "inLanguage": "tr-TR"
+    },
     {
       "@type": "LegalService",
       "@id": "https://salgurhukuk.com/#legalservice",
       "name": "Salgür Hukuk & Danışmanlık",
-      "image": "https://salgurhukuk.com/images/avukat-esref-salgur2.webp",
-      "telephone": "+90 542 631 00 64",
-      "priceRange": "$$",
       "url": "https://salgurhukuk.com/",
+      "telephone": "+905426310064",
+      "image": "https://salgurhukuk.com/images/avukat-esref-salgur1.webp",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Fevzi Çakmak Mah. İlay sok. No:4/13",
+        "streetAddress": "Fevzi Çakmak Mah. İlay Sok. No:4/13",
         "addressLocality": "Merkez",
         "addressRegion": "Uşak",
-        "postalCode": "64200",
+	    "postalCode": "64200",
         "addressCountry": "TR"
       },
       "geo": {
@@ -58,10 +63,43 @@
       "@id": "https://salgurhukuk.com/#avukat-m-esref-salgur",
       "name": "M. Eşref Salgür",
       "jobTitle": "Avukat",
-      "url": "https://salgurhukuk.com/karahalli-avukat.html",
       "affiliation": {
         "@id": "https://salgurhukuk.com/#legalservice"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://salgurhukuk.com/karahalli-avukat.html#webpage",
+      "url": "https://salgurhukuk.com/karahalli-avukat.html",
+      "name": "Karahallı Avukat | Av. M. Eşref Salgür - Salgür Hukuk",
+      "isPartOf": {
+        "@id": "https://salgurhukuk.com/#website"
+      },
+      "about": {
+        "@id": "https://salgurhukuk.com/#legalservice"
+      },
+      "mainEntity": {
+        "@id": "https://salgurhukuk.com/#legalservice"
+      },
+      "inLanguage": "tr-TR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://salgurhukuk.com/karahalli-avukat.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Anasayfa",
+          "item": "https://salgurhukuk.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Karahallı Avukat",
+          "item": "https://salgurhukuk.com/karahalli-avukat.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -93,8 +131,7 @@
       ]
     }
   ]
-}
-</script>
+}</script>
   <style>
     :root { 
         --gold: #b89551; 
