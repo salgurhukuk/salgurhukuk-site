@@ -83,58 +83,123 @@ a{transition:.3s}
 /* Genişletilmiş yerel hukuk sayfası bileşenleri */
 .deep-section{padding:64px 0;background:#fff}.deep-section.soft{background:#f4f6f9}.deep-wrap{max-width:1160px;margin:auto;padding:0 24px}.deep-kicker{color:#b89551;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}.deep-title{font-family:'Marcellus',serif;color:#0b1324;font-size:clamp(25px,3vw,34px);line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #b89551;display:inline-block}.deep-intro{max-width:900px;color:#566174;line-height:1.9;margin-bottom:28px}.deep-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.deep-card{background:#fff;border:1px solid #e5e8ee;border-top:4px solid #b89551;border-radius:12px;padding:24px;box-shadow:0 10px 25px #0f172a0c}.deep-card h3{font-family:'Marcellus',serif;color:#0b1324;font-size:20px}.deep-card p{color:#596273;line-height:1.8;font-size:14px}.deep-two{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:start}.deep-two p{line-height:1.9;color:#4b5563}.deep-aside{background:#0b1324;color:#fff;border-bottom:4px solid #b89551;border-radius:12px;padding:28px}.deep-aside h3{font-family:'Marcellus',serif;color:#fff}.deep-aside li{margin:0 0 12px;line-height:1.7}.doc-grid,.step-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.doc-card,.step-card{background:#fff;border:1px solid #e4e8ef;border-radius:12px;padding:22px;box-shadow:0 8px 20px #0f172a08}.doc-card h3,.step-card h3{font-family:'Marcellus',serif;color:#0b1324;font-size:18px}.doc-card p,.step-card p{font-size:13px;color:#596273;line-height:1.75}.step-no{display:inline-flex;width:40px;height:40px;border-radius:50%;background:#0b1324;color:#c7a44a;align-items:center;justify-content:center;font-weight:800;margin-bottom:12px}.deep-note{background:#fbf7ed;border-left:4px solid #b89551;padding:18px 22px;margin-top:22px;color:#4b5563;line-height:1.8}.faq-list{max-width:950px}.faq-item{background:#fff;border:1px solid #e2e6ed;border-radius:10px;margin:0 0 12px;padding:0 20px}.faq-item summary{cursor:pointer;list-style:none;padding:18px 30px 18px 0;font-weight:700;color:#0b1324;position:relative}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:'+';position:absolute;right:0;color:#b89551;font-size:24px;top:10px}.faq-item[open] summary:after{content:'−'}.faq-item p{color:#596273;line-height:1.8;padding-bottom:18px;margin:0}@media(max-width:850px){.deep-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.doc-grid,.step-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.deep-two{grid-template-columns:1fr}}@media(max-width:600px){.deep-wrap{padding:0 16px}.deep-section{padding:44px 0}.deep-grid,.doc-grid,.step-grid{grid-template-columns:1fr}}
 </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LegalService",
-  "@id": "https://salgurhukuk.com/#legalservice",
-  "name": "Salgür Hukuk & Danışmanlık",
-  "url": "https://salgurhukuk.com/",
-  "telephone": "+905426310064",
-  "image": "https://salgurhukuk.com/images/avukat.webp",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Fevzi Çakmak Mah. İlay Sok. No:4/13",
-    "addressLocality": "Uşak",
-    "addressRegion": "Uşak",
-    "addressCountry": "TR"
-  },
-  "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Banaz, Uşak, Türkiye"
-  }
-}
-</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Banaz’daki taşınmaz veya miras uyuşmazlığı için hangi belgeler gerekir?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tapu kayıtları, mirasçılık belgesi, veraset ve intikal evrakı, sözleşmeler, yazışmalar ve önceki başvuru evrakı başlangıç değerlendirmesinde yararlı olabilir."
+      "@type": "WebSite",
+      "@id": "https://salgurhukuk.com/#website",
+      "url": "https://salgurhukuk.com/",
+      "name": "Salgür Hukuk & Danışmanlık",
+      "inLanguage": "tr-TR"
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://salgurhukuk.com/#legalservice",
+      "name": "Salgür Hukuk & Danışmanlık",
+      "url": "https://salgurhukuk.com/",
+      "telephone": "+905426310064",
+      "image": "https://salgurhukuk.com/images/avukat-esref-salgur1.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Fevzi Çakmak Mah. İlay Sok. No:4/13",
+        "addressLocality": "Merkez",
+        "addressRegion": "Uşak",
+        "postalCode": "64200",
+        "addressCountry": "TR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 38.6744,
+        "longitude": 29.4059
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Uşak"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Banaz"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://salgurhukuk.com/#avukat-m-esref-salgur",
+      "name": "M. Eşref Salgür",
+      "jobTitle": "Avukat",
+      "affiliation": {
+        "@id": "https://salgurhukuk.com/#legalservice"
       }
     },
     {
-      "@type": "Question",
-      "name": "Dava mutlaka Banaz’da mı açılır?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Görevli ve yetkili mahkeme uyuşmazlığın türüne, kanundaki genel ve özel yetki kurallarına ve somut olayın özelliklerine göre belirlenir."
-      }
+      "@type": "WebPage",
+      "@id": "https://salgurhukuk.com/banaz-avukat.html#webpage",
+      "url": "https://salgurhukuk.com/banaz-avukat.html",
+      "name": "Banaz’da Hukuki Destek ve Avukatlık Hizmetleri | Salgur Hukuk",
+      "isPartOf": {
+        "@id": "https://salgurhukuk.com/#website"
+      },
+      "about": {
+        "@id": "https://salgurhukuk.com/#legalservice"
+      },
+      "mainEntity": {
+        "@id": "https://salgurhukuk.com/#legalservice"
+      },
+      "inLanguage": "tr-TR"
     },
     {
-      "@type": "Question",
-      "name": "Tebligat aldıysam ne yapmalıyım?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tebligatın türü, tebliğ tarihi ve içeriği gecikmeden incelenmelidir. İtiraz ve kanun yolu süreleri işlem türüne göre değişebilir."
-      }
+      "@type": "BreadcrumbList",
+      "@id": "https://salgurhukuk.com/banaz-avukat.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Anasayfa",
+          "item": "https://salgurhukuk.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Banaz’da Hukuki Destek ve Avukatlık Hizmetleri",
+          "item": "https://salgurhukuk.com/banaz-avukat.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Banaz’daki taşınmaz veya miras uyuşmazlığı için hangi belgeler gerekir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tapu kayıtları, mirasçılık belgesi, veraset ve intikal evrakı, sözleşmeler, yazışmalar ve önceki başvuru evrakı başlangıç değerlendirmesinde yararlı olabilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dava mutlaka Banaz’da mı açılır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Görevli ve yetkili mahkeme uyuşmazlığın türüne, kanundaki genel ve özel yetki kurallarına ve somut olayın özelliklerine göre belirlenir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tebligat aldıysam ne yapmalıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tebligatın türü, tebliğ tarihi ve içeriği gecikmeden incelenmelidir. İtiraz ve kanun yolu süreleri işlem türüne göre değişebilir."
+          }
+        }
+      ]
     }
   ]
-}</script></head>
+}</script>
+</head>
 <body>
 <header class="site-header">
 <div class="container">
