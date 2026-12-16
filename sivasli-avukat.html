@@ -18,82 +18,121 @@
     <meta property="og:image" content="https://salgurhukuk.com/images/avukat-esref-salgur2.webp">
     <meta name="twitter:card" content="summary_large_image">
 
-    <script type="application/ld+json">
+ <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebSite",
+      "@id": "https://salgurhukuk.com/#website",
+      "url": "https://salgurhukuk.com/",
+      "name": "Salgür Hukuk & Danışmanlık",
+      "inLanguage": "tr-TR"
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://salgurhukuk.com/#legalservice",
+      "name": "Salgür Hukuk & Danışmanlık",
+      "url": "https://salgurhukuk.com/",
+      "telephone": "+905426310064",
+      "image": "https://salgurhukuk.com/images/avukat-esref-salgur1.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Fevzi Çakmak Mah. İlay Sok. No:4/13",
+        "addressLocality": "Merkez",
+        "addressRegion": "Uşak",
+        "postalCode": "64200",
+        "addressCountry": "TR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 38.6744,
+        "longitude": 29.4059
+      },
+      "areaServed": [
         {
-          "@type": "LegalService",
-          "@id": "https://salgurhukuk.com/#legalservice",
-          "name": "Salgür Hukuk & Danışmanlık",
-          "image": "https://salgurhukuk.com/images/avukat-esref-salgur2.webp",
-          "telephone": "+90 542 631 00 64",
-          "url": "https://salgurhukuk.com/",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Fevzi Çakmak Mah. İlay sok. No:4/13",
-            "addressLocality": "Merkez",
-            "addressRegion": "Uşak",
-            "addressCountry": "TR"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 38.6744,
-            "longitude": 29.4059
-          },
-          "areaServed": [
-            {
-              "@type": "AdministrativeArea",
-              "name": "Uşak"
-            },
-            {
-              "@type": "AdministrativeArea",
-              "name": "Sivaslı"
-            }
-          ]
+          "@type": "AdministrativeArea",
+          "name": "Uşak"
         },
         {
-          "@type": "Person",
-          "@id": "https://salgurhukuk.com/#avukat-m-esref-salgur",
-          "name": "M. Eşref Salgür",
-          "jobTitle": "Avukat",
-          "url": "https://salgurhukuk.com/sivasli-avukat.html",
-          "affiliation": {
-            "@id": "https://salgurhukuk.com/#legalservice"
+          "@type": "AdministrativeArea",
+          "name": "Sivaslı"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://salgurhukuk.com/#avukat-m-esref-salgur",
+      "name": "M. Eşref Salgür",
+      "jobTitle": "Avukat",
+      "affiliation": {
+        "@id": "https://salgurhukuk.com/#legalservice"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://salgurhukuk.com/sivasli-avukat.html#webpage",
+      "url": "https://salgurhukuk.com/sivasli-avukat.html",
+      "name": "Sivaslı Avukat | Av. M. Eşref Salgür - Salgür Hukuk",
+      "isPartOf": {
+        "@id": "https://salgurhukuk.com/#website"
+      },
+      "about": {
+        "@id": "https://salgurhukuk.com/#legalservice"
+      },
+      "mainEntity": {
+        "@id": "https://salgurhukuk.com/#legalservice"
+      },
+      "inLanguage": "tr-TR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://salgurhukuk.com/sivasli-avukat.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Anasayfa",
+          "item": "https://salgurhukuk.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sivaslı Avukat",
+          "item": "https://salgurhukuk.com/sivasli-avukat.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sivaslı avukat hangi hukuki konularda destek sağlayabilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uşak merkezli büromuz; uyuşmazlığın niteliğine göre aile ve boşanma hukuku, ceza hukuku, iş hukuku, miras ve gayrimenkul hukuku alanlarında hukuki değerlendirme, danışmanlık ve avukatlık hizmeti sunmaktadır. Her başvuru kendi koşulları içinde incelenir."
           }
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Sivaslı avukat hangi hukuki konularda destek sağlayabilir?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Uşak merkezli büromuz; uyuşmazlığın niteliğine göre aile ve boşanma hukuku, ceza hukuku, iş hukuku, miras ve gayrimenkul hukuku alanlarında hukuki değerlendirme, danışmanlık ve avukatlık hizmeti sunmaktadır. Her başvuru kendi koşulları içinde incelenir."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Sivaslı ile bağlantılı hukuki işlerde destek alabilir miyim?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Büromuz Uşak Merkez'de bulunmaktadır. Sivaslı ile bağlantılı hukuki işlerde destek talebinizi değerlendirebiliriz. Hangi adliyenin veya mahkemenin görevli ve yetkili olduğu, uyuşmazlığın türüne ve yürürlükteki yargı çevresi düzenlemelerine göre belirlenir."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Avukatla çalışmak hak kaybını önler mi?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Hukuki destek; sürelerin, usul kurallarının, delillerin ve başvuru yollarının değerlendirilmesine yardımcı olabilir. Ancak her uyuşmazlığın sonucu somut olayın özelliklerine ve ilgili makamların değerlendirmesine bağlıdır; belirli bir sonuç garanti edilemez."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Sivaslı ile bağlantılı hukuki işlerde destek alabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Büromuz Uşak Merkez'de bulunmaktadır. Sivaslı ile bağlantılı hukuki işlerde destek talebinizi değerlendirebiliriz. Hangi adliyenin veya mahkemenin görevli ve yetkili olduğu, uyuşmazlığın türüne ve yürürlükteki yargı çevresi düzenlemelerine göre belirlenir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Avukatla çalışmak hak kaybını önler mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hukuki destek; sürelerin, usul kurallarının, delillerin ve başvuru yollarının değerlendirilmesine yardımcı olabilir. Ancak her uyuşmazlığın sonucu somut olayın özelliklerine ve ilgili makamların değerlendirmesine bağlıdır; belirli bir sonuç garanti edilemez."
+          }
         }
       ]
     }
-    </script>
+  ]
+}</script>
 
     <style>
         :root { 
