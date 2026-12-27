@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="tr">
 <head>
 <meta charset="utf-8"/>
@@ -58,7 +57,44 @@
         .toc-bar a:hover { color: var(--salgur-gold); }
         @media(max-width:576px){.article-card{padding:22px}.content-text{font-size:16px}h1{font-size:30px}}
 
-.quick-answer{background:#fff9eb;border:1px solid #e5d7ac;border-left:5px solid var(--salgur-gold);border-radius:10px;padding:20px 24px;margin:25px 0}.quick-answer h2{margin:0 0 10px;font-size:24px}.quick-answer p{margin:0;line-height:1.8}.expanded{margin:26px 0;padding:22px 24px;background:#fff;border:1px solid #e0e6ed;border-radius:11px}.expanded h2{margin-top:0}.expanded h3{margin-top:20px}.expanded .callout{margin:14px 0}.toc-compact{display:block;padding:18px 20px;margin:24px 0;background:#f8f9fa}.toc-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;border-bottom:2px solid var(--salgur-gold);padding-bottom:9px;margin-bottom:12px}.toc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.toc-group{border:1px solid #e0e6ed;border-radius:8px;background:#fff;min-width:0}.toc-group summary{padding:12px 35px 12px 14px;font-size:14px;list-style:none}.toc-group summary::-webkit-details-marker{display:none}.toc-group summary::after{content:'+';right:13px}.toc-group[open] summary::after{content:'−'}.toc-items{padding:7px 12px;display:grid}.toc-compact .toc-items a{font-size:13px;font-weight:500;line-height:1.45;padding:8px 4px;border-bottom:1px solid #f0f1f3;text-decoration:none;overflow-wrap:anywhere}.toc-compact .toc-items a:last-child{border-bottom:0}@media(max-width:640px){.toc-groups{grid-template-columns:1fr}.expanded{padding:18px}.toc-compact{padding:13px}}</style>
+.quick-answer{background:#fff9eb;border:1px solid #e5d7ac;border-left:5px solid var(--salgur-gold);border-radius:10px;padding:20px 24px;margin:25px 0}.quick-answer h2{margin:0 0 10px;font-size:24px}.quick-answer p{margin:0;line-height:1.8}.expanded{margin:26px 0;padding:22px 24px;background:#fff;border:1px solid #e0e6ed;border-radius:11px}.expanded h2{margin-top:0}.expanded h3{margin-top:20px}.expanded .callout{margin:14px 0}.toc-compact{display:block;padding:18px 20px;margin:24px 0;background:#f8f9fa}.toc-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;border-bottom:2px solid var(--salgur-gold);padding-bottom:9px;margin-bottom:12px}.toc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.toc-group{border:1px solid #e0e6ed;border-radius:8px;background:#fff;min-width:0}.toc-group summary{padding:12px 35px 12px 14px;font-size:14px;list-style:none}.toc-group summary::-webkit-details-marker{display:none}.toc-group summary::after{content:'+';right:13px}.toc-group[open] summary::after{content:'−'}.toc-items{padding:7px 12px;display:grid}.toc-compact .toc-items a{font-size:13px;font-weight:500;line-height:1.45;padding:8px 4px;border-bottom:1px solid #f0f1f3;text-decoration:none;overflow-wrap:anywhere}.toc-compact .toc-items a:last-child{border-bottom:0}@media(max-width:640px){.toc-groups{grid-template-columns:1fr}.expanded{padding:18px}.toc-compact{padding:13px}}
+
+/* Mobil yatay taşmayı önleyen hedefli düzenlemeler */
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;max-width:100%;overflow-x:clip}
+body{width:100%;max-width:100%;min-width:0;overflow-x:clip}
+.container,.row,.col-lg-8,.col-lg-4,.article-card,.content-text,.sidebar-card,.expanded,.toc-compact,.toc-groups,.toc-group,.toc-items,.quick-answer{min-width:0;max-width:100%}
+img,video,iframe,svg{max-width:100%;height:auto}
+.content-text,.content-text p,.content-text li,.content-text a,.expanded,.quick-answer,.toc-items a{overflow-wrap:anywhere;word-break:normal}
+.table-responsive{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+pre,code{max-width:100%;overflow-wrap:anywhere}
+header .container{min-width:0}
+header nav{min-width:0;flex-wrap:wrap;justify-content:center}
+header .nav-link{white-space:normal;overflow-wrap:anywhere;margin:0 5px}
+.toc-groups{grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+.toc-group{width:100%;min-width:0}
+.toc-items{min-width:0}
+@media(max-width:767.98px){
+  .container{width:100%;max-width:100%;padding-left:15px;padding-right:15px}
+  main.container{padding-left:12px;padding-right:12px}
+  main .row{margin-left:0;margin-right:0;--bs-gutter-x:0}
+  main .row>[class*="col-"]{padding-left:0;padding-right:0;min-width:0}
+  .article-card{padding:18px 14px;max-width:100%;overflow-wrap:anywhere}
+  .content-text{font-size:16px;line-height:1.75}
+  .content-text h1,.content-text h2,.content-text h3,h1,h2,h3{max-width:100%;overflow-wrap:anywhere}
+  .toc-compact{width:100%;padding:12px 10px}
+  .toc-groups{grid-template-columns:minmax(0,1fr)}
+  .toc-group summary{padding:12px 34px 12px 11px;overflow-wrap:anywhere}
+  .toc-items a{display:block;max-width:100%;white-space:normal}
+  .quick-answer,.expanded{padding:16px 13px}
+  .callout,.info-box{padding:15px 12px;max-width:100%;overflow-wrap:anywhere}
+  .sidebar-sticky{position:static}
+  header .container{justify-content:center!important;text-align:center}
+  header nav{width:100%;gap:8px!important}
+  header nav .nav-link{display:inline-block;font-size:14px}
+}
+@media(max-width:380px){.article-card{padding:15px 11px}h1{font-size:28px}.toc-title{font-size:18px}}
+</style>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
