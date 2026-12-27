@@ -1,3 +1,5 @@
+belirsiz-alacak-davasi.html
+%100
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -213,6 +215,16 @@
       .layout { grid-template-columns: 1fr; margin-top: 18px; }
       aside.sidebar { position: static; }
     }
+    /* Mobil yatay kayma / taşma önlemleri */
+    html, body { max-width: 100%; overflow-x: clip; }
+    .layout, .layout > *, article.content, aside.sidebar, .table-wrap, .toc-box, .alert-box, .disclaimer { min-width: 0; max-width: 100%; }
+    .table-wrap { -webkit-overflow-scrolling: touch; }
+    .table-wrap table { min-width: 560px; }
+    article p, article li, .topbar-group, .side-card p, .hero p.lead, .hero h1, .breadcrumb { overflow-wrap: anywhere; word-break: break-word; }
+    @media (max-width: 768px) {
+      .topbar .container, .topbar-group { gap: 6px 12px; }
+      .wa-float { right: 14px; bottom: 14px; padding: 10px 14px; font-size: 13px; }
+    }
     @media (max-width: 768px) {
       .nav-toggle { display: inline-block; }
       .nav-wrap { display: none; width: 100%; flex-direction: column; align-items: flex-start; padding: 12px 0 18px; }
@@ -246,7 +258,11 @@
       <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü Aç">☰</button>
       <div class="nav-wrap" id="navWrap">
         <nav aria-label="Ana Menü">
+          <a href="/usak-bosanma-avukati.html">Boşanma Avukatı</a>
           <a href="/usak-avukat.html">Uşak Avukat</a>
+          <a href="/hukuki-danismanlik.html">Hukuki Danışmanlık</a>
+          <a href="/hizmetler.html">Hizmetler</a>
+          <a href="/makaleler.html">Makaleler</a>
           <a href="/hakkimizda.html">Hakkımızda</a>
           <a href="/iletisim.html">İletişim</a>
         </nav>
@@ -441,3 +457,4 @@
   </script>
 </body>
 </html>
+belirsiz-alacak-davasi.html görüntüleniyor.
