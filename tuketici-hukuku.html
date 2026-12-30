@@ -39,8 +39,8 @@
   --line:#e4dcc9;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:"Inter","PT Sans",Arial,sans-serif;background:var(--cream);color:var(--ink);font-size:16.5px;line-height:1.75}
+html{scroll-behavior:smooth;max-width:100%;overflow-x:hidden}
+body{font-family:"Inter","PT Sans",Arial,sans-serif;background:var(--cream);color:var(--ink);font-size:16.5px;line-height:1.75;max-width:100%;overflow-x:hidden}
 h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif;color:var(--navy)}
 a{color:var(--navy)}
 img{max-width:100%}
@@ -88,6 +88,7 @@ h1{font-size:clamp(30px,4.6vw,46px);line-height:1.18;margin-bottom:16px}
 
 /* sections */
 section{padding:46px 0 8px}
+section.narrow{padding:46px 22px 8px}
 .snum{font-size:12px;letter-spacing:.3em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:8px}
 h2{font-size:clamp(24px,3vw,32px);margin-bottom:16px}
 h3{font-size:20px;margin:28px 0 10px}
@@ -110,7 +111,7 @@ ul.tick li:before{content:"";position:absolute;left:4px;top:15px;width:12px;heig
 .ghost h3{color:var(--gold-2)}
 
 /* tables */
-.tablewrap{overflow-x:auto;margin:20px 0}
+.tablewrap{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0}
 table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14.5px;min-width:640px}
 th{background:var(--navy);color:#f0e8d4;text-align:left;padding:12px 14px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-family:"Inter",Arial,sans-serif}
 td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -128,7 +129,7 @@ td b{color:var(--navy)}
 /* faq */
 .faq{margin:22px 0}
 .q{background:var(--paper);border:1px solid var(--line);margin-bottom:10px}
-.q button{all:unset;display:block;width:100%;padding:16px 44px 16px 20px;cursor:pointer;font-weight:600;color:var(--navy);position:relative;font-size:16px}
+.q button{all:unset;box-sizing:border-box;display:block;width:100%;padding:16px 44px 16px 20px;cursor:pointer;font-weight:600;color:var(--navy);position:relative;font-size:16px}
 .q button:after{content:"+";position:absolute;right:18px;top:12px;font-size:24px;color:var(--gold);font-weight:400;transition:transform .25s}
 .q.open button:after{transform:rotate(45deg)}
 .q .a{max-height:0;overflow:hidden;transition:max-height .35s ease}
@@ -165,17 +166,36 @@ footer li{list-style:none;margin-bottom:7px}
   .toc ol{columns:1}
   nav.main{gap:14px}
 }
+@media (max-width: 600px) {
+  .brand {
+    font-size: 22px;
+    letter-spacing: .12em;
+  }
+  .brand span {
+    letter-spacing: .2em;
+  }
+  .kicker {
+    letter-spacing: .18em;
+  }
+  .q button {
+    padding: 14px 40px 14px 16px;
+  }
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
 </style>
 </head>
 <body>
 
 <div class="strip"><div class="wrap">
   <span>Uşak merkezli hukuk ve danışmanlık ofisi</span>
-  <span><a href="tel:+905426310064">0542 631 00 64</a> &nbsp;·&nbsp; <a href="https://wa.me/905426310064" rel="noopener">WhatsApp</a></span>
+  <span><a href="tel:+905426310064">0542 631 00 64</a>  ·  <a href="https://wa.me/905426310064" rel="noopener">WhatsApp</a></span>
 </div></div>
 
 <header class="mast"><div class="wrap">
-  <a class="brand" href="https://salgurhukuk.com">SALGÜR<span>HUKUK &amp; DANIŞMANLIK — UŞAK</span></a>
+  <a class="brand" href="https://salgurhukuk.com">SALGÜR<span>HUKUK & DANIŞMANLIK — UŞAK</span></a>
   <nav class="main">
     <a href="https://salgurhukuk.com">Anasayfa</a>
     <a href="https://salgurhukuk.com/tuketici-hukuku.html">Tüketici Hukuku</a>
@@ -192,7 +212,7 @@ footer li{list-style:none;margin-bottom:7px}
   <div class="kicker">§ Rehber · Salgür Hukuk</div>
   <h1>Tüketici Hukuku: Tüketici Hakları, Hakem Heyeti ve Dava Süreci</h1>
   <p class="lead">Arızalı çıkan telefon, teslim edilmeyen internet siparişi, ayıplı araba ya da sözleşmedeki haksız şart… Tüketici hukukunun kapsamını, hangi yoldan (hakem heyeti mi, mahkeme mi) ilerleyeceğinizi, ispat için gereken belgeleri ve süreleri bu rehberde topladık.</p>
-  <div class="meta">30 Aralık 2026 · Salgür Hukuk &amp; Danışmanlık · Okuma süresi ~9 dakika</div>
+  <div class="meta">30 Aralık 2026 · Salgür Hukuk & Danışmanlık · Okuma süresi ~9 dakika</div>
 
   <div class="badges">
     <div class="badge"><b>186.000 TL</b><span>2026 tüketici hakem heyeti parasal sınırı (birleşik hizmetlerde 5 katı)</span></div>
@@ -374,7 +394,7 @@ footer li{list-style:none;margin-bottom:7px}
 <footer>
   <div class="wrap">
     <div>
-      <h4>Salgür Hukuk &amp; Danışmanlık</h4>
+      <h4>Salgür Hukuk & Danışmanlık</h4>
       <p>Uşak merkezli hukuk ve danışmanlık ofisi; tüketici hukuku, idare, ceza, miras ve bilişim hukuku alanlarında hukuki destek sunar. Bu sayfa genel bilgilendirme amaçlıdır; somut dosyanız için hukuki danışmanlık alın.</p>
     </div>
     <div>
@@ -395,7 +415,7 @@ footer li{list-style:none;margin-bottom:7px}
       </ul>
     </div>
   </div>
-  <div class="copy">© 2026 Salgür Hukuk &amp; Danışmanlık · Tüm hakları saklıdır.</div>
+  <div class="copy">© 2026 Salgür Hukuk & Danışmanlık · Tüm hakları saklıdır.</div>
 </footer>
 
 <!-- GTM / ahrefs kodları buraya eklenecek (var olan sayfalardaki snippet'lerle aynı) -->
